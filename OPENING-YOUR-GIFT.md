@@ -1,0 +1,145 @@
+<div align="center">
+
+<img src="profile/assets/icons/gift.svg" width="64" height="64" alt="">
+
+# Opening your gift
+
+### For Eric Osborne, if ever wanted: what this GitHub thing is, in plain words
+
+*Five minutes, and it asks you for nothing. It was made before you were asked, and one word from you changes any of it.*
+
+![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-4444b0?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--24-322a94?style=flat-square)
+![For](https://img.shields.io/badge/For-Eric_Osborne-64748b?style=flat-square)
+
+</div>
+
+## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
+
+1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A friend, Christopher, set up a home with your name on it.** It is on a site called GitHub, at the address Eric-Osborne. It was made before you were asked: one word from you changes it, hands it over or closes it. Nothing in it speaks for you.
+2. <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> **You owe nothing and you don't have to learn anything.** If you don't want it, one word takes it down.
+3. <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> **It comes alongside your own site and never replaces it.** It holds a short index of what you have published, and every page opens with a notice saying it is not yours. It is public, as a friend's tribute. What it becomes, and whether it stays, is yours to say.
+4. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Stepping inside takes about ten minutes, if you ever want to:** ask Christopher for an invitation, open the email from GitHub, sign in or make an account with a password only you type, and join.
+5. <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> **Your password is only yours.** Nobody who is really helping you will ever ask for it, or for a code sent to your phone. Not Christopher, not any helper.
+
+## <img src="profile/assets/icons/book-open.svg" width="24" height="24" alt=""> What GitHub is, in plain words
+
+Picture a filing cabinet that remembers. Every paper in it keeps every earlier version, who changed it, on what day, and
+why. Nothing is ever really lost, and a change can be taken back.
+
+**GitHub is that cabinet, on the internet.** It's where people who build websites and software keep their work. This one
+has drawers only you and the people you name can open, and a front window for what you choose to show the world.
+
+It runs on five words, and you already know every one of them from everyday life:
+
+| | In everyday life | On GitHub | What it means |
+|---|---|---|---|
+| <img src="profile/assets/icons/folder-lock.svg" width="16" height="16" alt=""> | A folder in the cabinet | a **repository** | one project, with every version kept |
+| <img src="profile/assets/icons/pencil-line.svg" width="16" height="16" alt=""> | A draft handed over with "have a look?" | a **pull request** | a change, waiting for someone to say yes |
+| <img src="profile/assets/icons/git-merge.svg" width="16" height="16" alt=""> | The "yes, put it in" | a **merge** | the yes. Nothing changes before this |
+| <img src="profile/assets/icons/git-branch.svg" width="16" height="16" alt=""> | A photocopy to scribble on, beside the original | a **branch** | try it out without touching the real one |
+| <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> | A sticky note on the folder | an **issue** | a question or a thought, kept with the folder |
+
+You don't need to know how to program to own one, or to read what's in it.
+
+## <img src="profile/assets/icons/gift.svg" width="24" height="24" alt=""> What has been set up
+
+A home, set up by Christopher and his helpers, at the address Eric-Osborne. Inside are twelve folders. Each one
+is a shelf kept ready. What is yours in them comes from public pages only: your name, links to your pages with a few of
+their own words, the shows your speaking page lists, a few dates, and your book's name. There is no photograph of you on them. Each has its page and the day it was read. The top of the page on GitHub is the exception: Christopher put your name, your picture, your tagline and your public links there on December 24, 2026, so that the place is ready to be handed to you. Say the word and any of it comes out.
+
+| | What | In plain words |
+|---|---|---|
+| <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | [`Eric-Osborne`](https://github.com/Eric-Osborne), the home itself | the building, with an owner's seat kept for you |
+| <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | 1 · [`.github`](https://github.com/Eric-Osborne/.github) | **Public.** The front door: the welcome page, this page, and the house rules every folder shares |
+| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | 2 · [`Eric-Osborne.github.io`](https://github.com/Eric-Osborne/Eric-Osborne.github.io) | **Public.** A friend's index of what you have published, each line traced to your own page. The first and largest door on every page goes to ericsosborne.com. Search engines are asked not to list it |
+| <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> | 3 · [`brand-assets`](https://github.com/Eric-Osborne/brand-assets) | **Public.** A placeholder mark the lab drew, and where every picture came from. Nothing on it is yours |
+| <img src="profile/assets/icons/door-open.svg" width="16" height="16" alt=""> | 4 · [`reading-room`](https://github.com/Eric-Osborne/reading-room) | **Private.** The back room: everything written for this home in one place. A PDF arrives beside each page once it is on GitHub |
+| <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | 5 · [`reading-room-public`](https://github.com/Eric-Osborne/reading-room-public) | **Public.** The front window: only what has been listed for visitors |
+| <img src="profile/assets/icons/scroll-text.svg" width="16" height="16" alt=""> | 6 · [`ops-standard-operating-procedures`](https://github.com/Eric-Osborne/ops-standard-operating-procedures) | **Private.** How each thing here is done, step by step, so nobody has to remember it |
+| <img src="profile/assets/icons/file-check.svg" width="16" height="16" alt=""> | 7 · [`ops-standard-operating-procedures-public`](https://github.com/Eric-Osborne/ops-standard-operating-procedures-public) | **Public.** The few of those steps that visitors may read |
+| <img src="profile/assets/icons/sprout.svg" width="16" height="16" alt=""> | 8 · [`proposals`](https://github.com/Eric-Osborne/proposals) | **Private.** Ideas offered, never asked. "Not now" is a complete answer, and so is silence |
+| <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | 9 · [`legal`](https://github.com/Eric-Osborne/legal) | **Private.** A place for paperwork, if you ever want one: nothing in it yet, and nothing in it is advice |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | 10 · [`changelog-astro`](https://github.com/Eric-Osborne/changelog-astro) | **Private.** Where the record of what was done here is written, in plain words |
+| <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | 11 · [`changelog-astro-public`](https://github.com/Eric-Osborne/changelog-astro-public) | **Public.** The same record, as pages anyone can read |
+| <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | 12 · [`.github-private`](https://github.com/Eric-Osborne/.github-private) | **Private.** The page the members of this home see |
+| <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | A second owner | a spare key, held by Christopher, so the place never depends on one person, you included |
+
+## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
+
+**What happens only if you ask for it**
+- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> An email from GitHub, inviting you to join `Eric-Osborne` as an owner. None is sent before you ask.
+- <img src="profile/assets/icons/bell.svg" width="16" height="16" alt=""> Some more emails, when things change. You can turn these down in GitHub's settings, or ignore them.
+- <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> You may see AI helpers named in the history, like Alfred and Littlebird. They do the typing; a person says yes to what they prepare.
+
+**What won't happen, either way**
+- <img src="profile/assets/icons/heart.svg" width="16" height="16" alt=""> No bill. GitHub's free plan is all this needs. If anything ever costs money, someone asks you first, and "no" is fine.
+- <img src="profile/assets/icons/shield-check.svg" width="16" height="16" alt=""> Nothing goes public just because it's written here. A page reaches the front window only after it's listed and a check has read it.
+- <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> Nobody asks for your password, a sign-in code, or the login to anything else you own. Not Christopher, not any helper.
+- <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> Nothing is written about you beyond what your own public pages, Psanctuary's page about you and your book's product page say. No page here speaks for you or guesses at what you want.
+
+And wanting anything changed is still **one message to Christopher.** You never need GitHub for that.
+
+## <img src="profile/assets/icons/footprints.svg" width="24" height="24" alt=""> Your first ten minutes
+
+None of this is needed. The steps are here for the day you feel like stepping inside, and not before.
+
+```mermaid
+flowchart LR
+  A["Read this page"] --> B["Open the invitation<br/>email from GitHub"]
+  B --> C["Make an account<br/>(a password only you type)"]
+  C --> D["Join"]
+  D --> E["Stop. That's all."]
+  E -. "another day" .-> F["The first hour<br/>(SOP-COM-001)"]
+```
+
+1. **Open the invitation.** If you ask for one, it comes by email, from GitHub, and says you've been invited to join `Eric-Osborne`. Press the button in it. *You should see:* GitHub asking you to sign in, with a link to make an account.
+2. **Sign in, or make an account with a password only you type.** Use your own email address. Nobody else types the password, sees it or keeps it. *You should see:* a box asking for a username.
+3. **Choose a login name of your own.** Not `Eric-Osborne`: the note below says why. It's public and it lasts, so your first name and something you like works well. *You should see:* a puzzle, or a code sent to your email.
+4. **Enter the code,** and choose the **Free** plan if GitHub asks. *You should see:* a nearly empty page, with a little patterned picture at the top right.
+5. **Join.** Go back to the email and press its button once more. *You should see:* the `Eric-Osborne` page, and its name under your profile.
+
+> [!NOTE]
+> **Eric-Osborne is only the address,** and an address can be renamed. (`ericosborne` was already taken.) GitHub also keeps people's login names and organisation names in
+> one pool, so no two can be the same: pick a different login for yourself. An owner is
+> whoever holds a key, whatever their login is called.
+
+That's all for one day. If the email has gone stale by the time you open it (GitHub lets an invitation lapse after a
+week), nothing is lost: one message to Christopher and a fresh one is on its way.
+
+When you have an hour, [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md)
+goes on from here, one step at a time: two-factor sign-in, five words, and reading your room in a browser. Nothing in it
+asks you to type a command. The link opens the universal copy, in the public template it comes from; your reading room
+keeps this home's own copy.
+
+## <img src="profile/assets/icons/message-circle-question.svg" width="24" height="24" alt=""> What you might be wondering
+
+| | Question | Answer |
+|---|---|---|
+| <img src="profile/assets/icons/wrench.svg" width="16" height="16" alt=""> | Can I break it? | Reading can't break anything. A change waits for a person to accept it, and an accepted change can be taken back. |
+| <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | Would it really be mine? | If you want it, yes: an owner sees everything and decides who else can. The second owner is a spare key, not a landlord. |
+| <img src="profile/assets/icons/log-in.svg" width="16" height="16" alt=""> | Why couldn't my login be Eric-Osborne? | That name is the organisation's, and GitHub won't give one name to both an organisation and a person. Your login is only how you sign in. The place would still be yours. |
+| <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | Why is there so little here? | On purpose. Your own site says what your work is, so these pages keep to an index and point there. Nothing has been written in your name, and what no public page says is left open for you. |
+| <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. To ask for a change, send a message to Christopher. |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | Nobody will mind. The pages stay as they are, and they go on saying they were made before you were asked. |
+| <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | What if the person who set this up disappears? | That's why there are two owners. Everything is ordinary files you can download, and anyone you choose can read them. |
+| <img src="profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> | Someone is asking for my password or a code. | The answer is no, whoever they say they are. Tell Christopher. |
+
+## <img src="profile/assets/icons/sprout.svg" width="24" height="24" alt=""> What it could become
+
+> [!IMPORTANT]
+> **This part is a picture of what's possible, not a plan and not advice.** None of it is needed,
+> and some of it may never arrive.
+
+Today this is a door to your site, a short index and some empty shelves. Whether anything more is ever built on it is yours to say. Three things are here for the curious, and only for the curious:
+
+- <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear.** The workspace `eric-osborne` holds the short list of what this home is doing, and a seat in it is kept for you. Its tasks are numbered `EROS-1` and so on. That key is ours, only for counting; it is not your ESO, and never a name for your work.
+- <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> **Memory for your own AI helper,** if you work with one: plain notes it can find again in the next conversation. The place is called `vault`. It is meant to be public, so only public things go in it, and one word makes it private.
+- <img src="profile/assets/icons/compass.svg" width="16" height="16" alt=""> **A tour of what other homes built this way hold:** [*What a home can hold*](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/WHAT-A-HOME-CAN-HOLD.md).
+
+**What stays true, whatever you say:** you decide, your password stays yours, and "not now" is always a complete
+answer.
+
+---
+
+<sub>Written for Eric Osborne by Christopher's lab. Icons: Lucide (ISC). The first-hour procedure this page leads to is [SOP-COM-001](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md): the universal copy, in the public template it comes from. The same page is on slides: [open the deck](https://github.com/Eric-Osborne/.github/blob/main/decks/opening-your-gift.marp.pdf) (source: [`decks/opening-your-gift.marp.md`](https://github.com/Eric-Osborne/.github/blob/main/decks/opening-your-gift.marp.md)), and this page is also a [PDF](https://github.com/Eric-Osborne/.github/blob/main/OPENING-YOUR-GIFT.pdf).</sub>
