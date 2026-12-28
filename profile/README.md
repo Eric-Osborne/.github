@@ -1,3 +1,4 @@
+<!-- standing:start -->
 # Unofficial: set up by a friend
 
 **This is not Eric Osborne's own account.**
@@ -8,6 +9,7 @@
 > **His own site is the real front door: <https://ericsosborne.com/>.** To reach him, go there.
 >
 > **It is his to keep, or gone, on one word from him.** Until then, everything here is Christopher's doing and Christopher's to answer for. Any name, picture, tagline, link or contact address shown at the top of this page is Eric Osborne's own. Christopher put it there on December 24, 2026, not Eric Osborne. More: [`UNOFFICIAL.md`](https://github.com/Eric-Osborne/.github/blob/main/UNOFFICIAL.md).
+<!-- standing:end -->
 
 <p align="center">
   <a href="https://ericsosborne.com/"><picture>
