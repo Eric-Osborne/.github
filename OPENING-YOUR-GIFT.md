@@ -6,7 +6,7 @@
 
 ### For Eric Osborne, if ever wanted: what this GitHub thing is, in plain words
 
-*Five minutes, and it asks you for nothing. It was made before you were asked, and one word from you changes any of it.*
+*Five minutes, and it asks you for nothing. It was made before you were asked, and one word from you changes any of it. It is still finding its fit with what you are doing, and becomes yours only if you take the keys.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-4444b0?style=flat-square)
 ![Changed](https://img.shields.io/badge/Changed-2026--12--24-322a94?style=flat-square)

@@ -4,7 +4,7 @@ theme: default
 paginate: true
 size: 16:9
 title: Opening your gift · Eric-Osborne
-description: For Eric Osborne, if ever wanted. A home set up on GitHub by a friend, Christopher. It was made before he was asked, and it asks for nothing.
+description: For Eric Osborne, if ever wanted. A home set up on GitHub by a friend, Christopher. It was made before Eric Osborne was asked, and it asks for nothing.
 style: |
   /* Tone: the organisation's four shades from my-template/proposals-template/TONES.md (bare hex, no #). The ground is
      the walkthrough deck's slate for every family; the family shows in the left rule, the stops, the headings' rule and
@@ -55,7 +55,7 @@ style: |
 
 ## For Eric Osborne, if ever wanted: what this GitHub thing is, in plain words
 
-<span class="small">Five minutes. It asks you for nothing. It was made before you were asked. The same words, as a page you can read any time: OPENING-YOUR-GIFT.md in this home on GitHub.</span>
+<span class="small">Five minutes. It asks you for nothing. It is unofficial, and was made before you were asked. It is still finding its fit with what you are doing, and becomes yours only if you take the keys. The same words, as a page you can read any time: OPENING-YOUR-GIFT.md in this home on GitHub.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 

@@ -6,7 +6,7 @@ This is the default contributing guide for every repository under `Eric-Osborne`
 
 ## Before you contribute
 
-This home was set up for Eric Osborne by a friend, Christopher (drasticstatic on GitHub), beside his own public site and before he was asked. One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher. Please:
+This home was set up for Eric Osborne by a friend, Christopher (drasticstatic on GitHub), beside his own public site and before Eric Osborne was asked. One word from Eric Osborne changes it, hands it over or closes it. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. Nothing here speaks for Eric Osborne, for any church or for any publisher. Please:
 
 - Never write about Eric Osborne beyond Eric Osborne's own published pages, and name the page. Never retell, review or quote from the book.
 - Never make a claim about results, money, health, faith or law, and never add guidance on any substance.
