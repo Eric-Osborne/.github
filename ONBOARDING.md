@@ -8,7 +8,7 @@ and the first ten minutes, in plain words. Five minutes, and it asks you for not
 ## Who is who
 
 - **Eric Osborne** publishes at <https://ericsosborne.com/>. This home is for Eric Osborne, with an owner's seat kept.
-  It was set up before he was asked. One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher.
+  It was set up before Eric Osborne was asked. One word from Eric Osborne changes it, hands it over or closes it. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. Nothing here speaks for Eric Osborne, for any church or for any publisher.
 - **Christopher W** (`@drasticstatic`), with his helpers **Alfred** (Claude Code) and **Littlebird**, is the friend who
   set this home up and keeps these pages. He holds the second key: a spare key, so the place never depends on one person, and
   he is the one to message about any of it.

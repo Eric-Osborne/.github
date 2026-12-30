@@ -4,11 +4,11 @@
 **This is not Eric Osborne's own account.**
 
 > [!IMPORTANT]
-> **A friend made this home as a tribute: Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not Eric Osborne.** He has not been asked about it and has not agreed to anything.
+> **A friend made this home as a tribute: Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not Eric Osborne.** Eric Osborne has not been asked about it and has not agreed to anything.
 >
-> **His own site is the real front door: <https://ericsosborne.com/>.** To reach him, go there.
+> **Eric Osborne's own site is the real front door: <https://ericsosborne.com/>.** To reach Eric Osborne, go there.
 >
-> **It is his to keep, or gone, on one word from him.** Until then, everything here is Christopher's doing and Christopher's to answer for. Any name, picture, tagline, link or contact address shown at the top of this page is Eric Osborne's own. Christopher put it there on December 24, 2026, not Eric Osborne. More: [`UNOFFICIAL.md`](https://github.com/Eric-Osborne/.github/blob/main/UNOFFICIAL.md).
+> **It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. One word from Eric Osborne keeps it or closes it.** Until then, everything here is Christopher's doing and Christopher's to answer for. Any name, picture, tagline, link or contact address shown at the top of this page is Eric Osborne's own. Christopher put it there on December 24, 2026, not Eric Osborne. More: [`UNOFFICIAL.md`](https://github.com/Eric-Osborne/.github/blob/main/UNOFFICIAL.md).
 <!-- standing:end -->
 
 <p align="center">
@@ -22,7 +22,7 @@
   <a href="https://ericsosborne.com/"><img alt="Go to Eric Osborne's own site: ericsosborne.com" src="https://img.shields.io/badge/go_to-ericsosborne.com-4444b0?style=for-the-badge"></a>
 </p>
 
-<p align="center"><b>This home was set up for Eric Osborne by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub), before he was asked.<br>One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher.</b></p>
+<p align="center"><b>This home was set up for Eric Osborne by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub), before Eric Osborne was asked.<br>One word from Eric Osborne changes it, hands it over or closes it. It is still finding its fit with what Eric Osborne is doing, and becomes Eric Osborne's only if Eric Osborne takes the keys. Nothing here speaks for Eric Osborne, for any church or for any publisher.</b></p>
 
 ## <img src="https://raw.githubusercontent.com/Eric-Osborne/.github/main/profile/assets/icons/door-open.svg" width="24" height="24" alt=""> A friend's index, and a door to his own site
 
